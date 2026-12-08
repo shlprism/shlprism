@@ -1,1 +1,1 @@
-![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31boy6epxauute76zacjskgv6h7a&theme=nord&header=0&avatar=0)
+![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31boy6epxauute76zacjskgv6h7a&theme=nord&count=1&width=260&radius=0&art=0&header=0&time=0&avatar=0&progress=0&duration=1&album=1&profile=off)
